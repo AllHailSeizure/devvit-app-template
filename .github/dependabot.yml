@@ -17,6 +17,10 @@ updates:
         exclude-patterns:
           - "devvit"
           - "@devvit/*"
+        # Major upgrades get individual PRs; keep unrelated breaking changes out of this batch.
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
