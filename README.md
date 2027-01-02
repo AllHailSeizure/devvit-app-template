@@ -27,6 +27,8 @@
 
 On GitHub, open this repo and choose **Use this template → Create a new repository**.
 
+Set up an active branch ruleset under **Settings > Rules > Rulesets** for the new repository's default branch (normally `master`). Require pull requests and the GitHub Actions CI status check named `Check` (from `.github/workflows/ci.yml`), block force pushes, and restrict branch deletion. If `Check` is not yet selectable, let CI run once before adding it. Confirm the ruleset is active before merging; creating a repo from this template does not configure its branch ruleset.
+
 ### 2. Rename and configure
 
 Clone your new repo, then update:
